@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huggins Cancer Care</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+              url('https://images.unsplash.com/photo-1580281657521-5b4a5d88f8c3');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 3rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin: 20px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #e91e63;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #c2185b;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+  color: #e91e63;
+}
+
+.about img,
+.services img,
+.community img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer a {
+  color: #e91e63;
+  text-decoration: none;
+}
+
+@media(max-width: 768px){
+  header h1 {
+    font-size: 2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Huggins Cancer Care</h1>
+  <p>Providing Compassion, Support, and Hope to Families Impacted by Cancer Across Georgia</p>
+  <a href="#donate" class="btn">Donate Now</a>
+</header>
+
+<section class="about">
+  <h2 class="section-title">About Us</h2>
+  <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67" alt="Cancer support group">
+  <p>
+    Huggins Cancer Care is a nonprofit organization dedicated to supporting individuals 
+    and families affected by cancer. We provide emotional, financial, and educational 
+    resources to ensure no one faces cancer alone.
+  </p>
+  <p style="margin-top:15px;">
+    <strong>We provide non-medical support</strong>, focusing on practical assistance, 
+    emotional care, and community resources to help patients and families navigate 
+    their cancer journey with dignity and hope.
+  </p>
+  <p style="margin-top:15px;">
+    We proudly support communities around Georgia, extending our services to individuals 
+    and families in need throughout the state.
+  </p>
+</section>
+
+<section class="mission">
+  <h2 class="section-title">Our Mission</h2>
+  <p>
+    Our mission is to offer compassionate non-medical support, critical resources, and unwavering 
+    encouragement to individuals battling cancer while empowering families and communities 
+    across Georgia through education and advocacy.
+  </p>
+</section>
+
+<section class="services">
+  <h2 class="section-title">Services We Provide</h2>
+  <div class="services-grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1584515933487-779824d29309" alt="Counseling">
+      <h3>Emotional Support</h3>
+      <p>Professional counseling referrals and peer support groups for patients and families.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464" alt="Financial assistance">
+      <h3>Financial Assistance</h3>
+      <p>Help with transportation, daily living expenses, and essential needs.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb" alt="Community outreach">
+      <h3>Community Outreach</h3>
+      <p>Workshops, awareness campaigns, volunteer programs, and support events throughout Georgia.</p>
+    </div>
+  </div>
+</section>
+
+<section class="community">
+  <h2 class="section-title">Community Engagement</h2>
+  <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb" alt="Community event">
+  <p>
+    We actively engage communities around Georgia through fundraising events, awareness walks, 
+    volunteer initiatives, and partnerships to extend our reach and maximize impact statewide.
+  </p>
+</section>
+
+<section class="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <p><strong>Email:</strong> amartin@hugginscancercare.org</p>
+  <p><strong>Phone:</strong> 404-245-5819</p>
+</section>
+
+<section id="donate" style="text-align:center; padding:60px 20px;">
+  <h2 class="section-title">Support Our Mission</h2>
+  <p>Your generous donation helps us provide life-changing non-medical support to communities across Georgia.</p>
+  <a href="#" class="btn">Make a Donation</a>
+</section>
+
+<footer>
+  <p>&copy; 2026 Huggins Cancer Care | 501(c)(3) Nonprofit Organization</p>
+</footer>
+
+</body>
+</html>
